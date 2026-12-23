@@ -1,6 +1,8 @@
 # aseprite-builder
 Build Aseprite using Github action
 
+> This is a fork of [a1393323447/aseprite-builder](https://github.com/a1393323447/aseprite-builder). In this fork, the `Build and release Aseprite` workflow builds for **Windows only**. Use the original repository if you also need its Ubuntu and macOS builds.
+
 # What should you do?
 - fork this repo
 - **enable workflow `Build and release Aseprite` in `Actions -- Workflows`**
